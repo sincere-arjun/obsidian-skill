@@ -1,0 +1,24 @@
+{
+  "name": "obsidian-skill",
+  "version": "1.0.0",
+  "description": "Manage Obsidian vaults, notes, and knowledge bases from OpenClaw/Clawd",
+  "main": "obsidian.js",
+  "bin": {
+    "obsidian": "./obsidian.js"
+  },
+  "scripts": {
+    "test": "node obsidian.js --help"
+  },
+  "keywords": [
+    "openclaw",
+    "clawd",
+    "obsidian",
+    "notes",
+    "knowledge",
+    "markdown",
+    "agent-skill"
+  ],
+  "author": "SecureSkills",
+  "license": "MIT",
+  "dependencies": {}
+}
